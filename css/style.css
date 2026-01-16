@@ -1,0 +1,90 @@
+body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background-color: #ffe4ec;
+      color: #4a4a4a;
+    }
+
+    header {
+      text-align: center;
+      background-color: #ffc0cb;
+      padding: 20px;
+    }
+
+    header img {
+      width: 150px;
+      border-radius: 10px;
+    }
+
+    header h1 {
+      margin-top: 10px;
+      font-size: 2rem;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 30px auto;
+      background-color: #fff0f5;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ffc0cb;
+      margin-top: 5px;
+      font-size: 1em;
+      background-color: #fff;
+    }
+
+    select[multiple] {
+      height: 150px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 25px;
+      background-color: #ff69b4;
+      color: white;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff1493;
+    }
+
+    #resumen {
+      max-width: 600px;
+      margin: 30px auto;
+      background-color: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: block;
+    }
+
+    #resumen h2 {
+      color: #d63384;
+      margin-top: 0;
+    }
+
+    footer {
+      text-align: center;
+      margin: 30px 0;
+      color: #888;
+    }

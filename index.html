@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pedido de Rollitos de Canela</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="javascript/javascript.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="img/logotipo-ilustracion-dibujos-animados-rollo-canela-al-horno_499212-952.avif" alt="Rollitos de Canela" />
+    <h1>🥐 Pedido de Rollitos de Canela SUGAR BOM BOM 🥐</h1>
+  </header>
+
+
+
+  <form id="formularioPedido">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre" >
+
+    <label for="cedula">Cédula:</label>
+    <input type="text" id="cedula" name="cedula" >
+
+    <label for="tipo-rollito">Tipo de rollito de canela:</label>
+    <select id="tipo-rollito" name="tipo-rollito">
+      <option value="">Seleccione uno</option>
+      <option value="Clásico">Clásico</option>
+      <option value="Chocolate">Chocolate</option>
+      <option value="Manzana">Manzana</option>
+      <option value="Red Velvet">Red Velvet</option>
+    </select>
+
+    <label for="toppings">Toppings:</label>
+    <select id="toppings" name="toppings">
+      <option value="">Seleccione uno</option>
+      <option value="Queso crema">Queso crema</option>
+      <option value="Glaseado de vainilla">Glaseado de vainilla</option>
+      <option value="Glaseado de chocolate">Glaseado de chocolate</option>
+      <option value="Frutas">Claseado Chai</option>
+    </select>
+
+    <label for="formato">Formato del rollito:</label>
+    <select id="formato" name="formato">
+      <option value="">Seleccione uno</option>
+      <option value="Individual">Individual</option>
+      <option value="Paquete de 6">Paquete de 6</option>
+      <option value="Paquete de 12">Paquete de 12</option>
+    </select>
+
+    <label for="cantidad">Cantidad:</label>
+    <input type="number" id="cantidad" name="cantidad" min="1" >
+
+    <label for="tipo-envio">Tipo de envío:</label>
+    <select id="tipo-envio" name="tipo-envio" >
+      <option value="">Seleccione uno</option>
+      <option value="A domicilio">A domicilio</option>
+      <option value="Retirar en el local">Retirar en el local</option>
+    </select>
+
+    <button type="button" onclick="enviar()">Enviar Pedido</button>
+  </form>
+
+
+  
+
+  <div id="resumen">
+    <h2>📋 Resumen del Pedido</h2>
+    <p id="resultado"></p>
+  </div>
+
+  <footer>
+    © 2025 Rollitos Dulces. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
